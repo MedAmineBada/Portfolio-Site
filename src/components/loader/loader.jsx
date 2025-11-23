@@ -1,10 +1,9 @@
 import styles from "./loader.module.css";
-import { Spinner } from "react-bootstrap";
 import Shuffle from "@/components/ui/shadcn-io/shuffle/index.jsx";
 
-function Loader() {
+function Loader({ fadeOut }) {
   return (
-    <div className={styles.cont}>
+    <div className={`${styles.cont} ${fadeOut ? styles.fadeOut : ""}`}>
       <Shuffle
         duration={1}
         text="Loading"

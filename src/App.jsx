@@ -1,12 +1,14 @@
 import "./App.css";
-import Loader from "./components/loader/loader.jsx";
-import Down from "./components/down/down.jsx";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Home from "@/pages/Home.jsx";
 
 function App() {
   return (
-    <>
-      <Loader></Loader>
-    </>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Home />} />
+      </Routes>
+    </BrowserRouter>
   );
 }
 

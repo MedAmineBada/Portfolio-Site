@@ -12,6 +12,9 @@
   text-align: center;
   gap: 16px;
   width: 100%;
+
+  opacity: 1;
+  transition: opacity 0.6s ease;
 }
 .text {
   user-select: none;
@@ -20,7 +23,9 @@
   color: #c3083f;
   text-align: center;
 }
-
+.fadeOut {
+  opacity: 0;
+}
 @keyframes gradientText {
   0% {
     background-position: 0;
