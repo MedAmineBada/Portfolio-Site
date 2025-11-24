@@ -4,16 +4,20 @@ function Hero() {
   return (
     <>
       <div className={styles.hero_container}>
-        <div className={styles.hero_content}>
-          <div className={styles.text}>
-            <h1>Mohammed Amine Bada</h1>
+        <div className={styles.text}>
+          <div className={styles.job}>
+            <h2>Software Developer & IT Student</h2>
           </div>
-          <div className={styles.image}>
-            <img src="src/assets/images/me1.png" alt="" />
+          <div className={styles.greeting}>
+            <h1>
+              Hello! I'm <span>Mohammed</span>,<br /> Welcome to my portfolio
+              site.
+            </h1>
           </div>
         </div>
-        <Stars></Stars>
+        <img src="src/assets/images/me.png" alt="" />
       </div>
+      <Stars></Stars>
     </>
   );
 }
