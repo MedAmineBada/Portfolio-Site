@@ -15,7 +15,7 @@ function Hero() {
             </h1>
           </div>
         </div>
-        <img src="src/assets/images/me.png" alt="" />
+        <img src="src/assets/images/me1.png" alt="" />
       </div>
       <Stars></Stars>
     </>
