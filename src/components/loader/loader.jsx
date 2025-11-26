@@ -1,9 +1,11 @@
 import styles from "./loader.module.css";
 import Shuffle from "@/components/ui/shadcn-io/shuffle/index.jsx";
 
-function Loader({ fadeOut }) {
+function Loader({ fadeOut, darkmode = false }) {
   return (
-    <div className={`${styles.cont} ${fadeOut ? styles.fadeOut : ""}`}>
+    <div
+      className={`${fadeOut ? styles.fadeOut : ""} ${darkmode ? styles.cont_darkmode : styles.cont}`}
+    >
       <Shuffle
         duration={1}
         text="Loading"
@@ -15,7 +17,6 @@ function Loader({ fadeOut }) {
           fontFamily: "bebas neue",
         }}
       />
-      {/*<h1 className={styles.text}>Loading, Please Wait.</h1>*/}
     </div>
   );
 }

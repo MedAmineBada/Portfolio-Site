@@ -1,0 +1,232 @@
+.container {
+  position: fixed;
+  top: 2%;
+  left: 1.5%;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 97%;
+  background-color: white;
+  padding: 0 2%;
+  border-radius: 10px;
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 10px 0;
+  }
+  .logo h1 {
+    font-size: 32px;
+    font-family: Nomaden, sans-serif;
+    margin: 0;
+    color: #232323;
+  }
+  .text {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 12px;
+    padding-top: 5px;
+  }
+  .logo h2 {
+    padding-top: 9px;
+    display: flex;
+    color: rgba(35, 35, 35, 0.63);
+    font-size: 14px;
+    font-family: Poppins, sans-serif;
+    text-transform: uppercase;
+  }
+  .img {
+    background-color: #232323;
+    width: 6%;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    transition-duration: 300ms;
+    cursor: pointer;
+  }
+
+  .logo img {
+    width: 100%;
+  }
+  .logo .img:hover {
+    background-color: #000000;
+    filter: invert(100%);
+  }
+  .nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    cursor: pointer;
+    color: #232323;
+    padding: 10px;
+    border-radius: 10px;
+    margin-right: -10px;
+    transition-duration: 300ms;
+  }
+  .nav h2 {
+    padding-top: 2px;
+    font-family: Poppins, sans-serif;
+    text-transform: uppercase;
+    font-size: 18px;
+    margin: 0;
+    transition-duration: 300ms;
+  }
+  .nav svg {
+    font-size: 24px;
+    padding-top: 4px;
+  }
+  .nav:hover {
+    color: #ffffff;
+    background-color: #232323;
+  }
+  .nav:hover > h2 {
+    color: #ffffff;
+  }
+  .right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .right h2 {
+    cursor: pointer;
+    text-transform: uppercase;
+    margin: 0;
+    padding-top: 2px;
+    font-family: Poppins, sans-serif;
+    font-size: 18px;
+    transition-duration: 300ms;
+  }
+  .right .switch {
+    padding: 10px;
+    border-radius: 10px;
+    transition-duration: 300ms;
+    cursor: pointer;
+  }
+  .right .switch:hover {
+    background-color: #232323;
+    color: #ffffff;
+  }
+}
+.container_darkmode {
+  position: fixed;
+  top: 2%;
+  left: 1.5%;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 97%;
+  background-color: #1a1a1c;
+  padding: 0 2%;
+  border-radius: 10px;
+
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 10px 0;
+  }
+  .logo h1 {
+    font-size: 32px;
+    font-family: Nomaden, sans-serif;
+    margin: 0;
+    color: #ffffff;
+  }
+  .text {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 12px;
+    padding-top: 5px;
+  }
+  .logo h2 {
+    padding-top: 9px;
+    display: flex;
+    color: rgba(255, 255, 255, 0.63);
+    font-size: 14px;
+    font-family: Poppins, sans-serif;
+    text-transform: uppercase;
+  }
+  .logo .img {
+    width: 6%;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    transition-duration: 300ms;
+    cursor: pointer;
+    background-color: #232323;
+  }
+
+  .logo img {
+    width: 100%;
+    transition-duration: 500ms;
+  }
+  .logo .img:hover {
+    background-color: #fff;
+    box-shadow: white 0 0 10px;
+  }
+  .logo .img:hover > img {
+    filter: invert(100%);
+  }
+  .nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    cursor: pointer;
+    color: #fff;
+    padding: 10px;
+    border-radius: 10px;
+    margin-right: -10px;
+    transition-duration: 300ms;
+  }
+  .nav h2 {
+    padding-top: 2px;
+    font-family: Poppins, sans-serif;
+    text-transform: uppercase;
+    font-size: 18px;
+    margin: 0;
+    transition-duration: 300ms;
+  }
+  .nav svg {
+    font-size: 24px;
+    padding-top: 4px;
+  }
+  .nav:hover {
+    color: #232323;
+    background-color: #fff;
+    box-shadow: white 0 0 10px;
+  }
+  .nav:hover > h2 {
+    color: #232323;
+  }
+  .right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .right h2 {
+    cursor: pointer;
+    text-transform: uppercase;
+    margin: 0;
+    padding-top: 2px;
+    font-family: Poppins, sans-serif;
+    font-size: 18px;
+    transition-duration: 300ms;
+  }
+  .right .switch {
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    transition-duration: 300ms;
+    cursor: pointer;
+  }
+  .right .switch:hover {
+    background-color: #fff;
+    box-shadow: white 0 0 10px;
+    color: #232323;
+  }
+}

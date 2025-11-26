@@ -1,121 +1,19 @@
-.hero_container {
-  max-width: 100%;
+.container {
+  width: 100%;
   height: 100vh;
-  align-items: center;
-
-  display: flex;
-  justify-content: space-evenly;
+  background-color: lightgrey;
+  overflow-x: hidden;
 }
-
-.text {
-  z-index: 10;
-  color: #fff;
-  text-align: left;
-  user-select: none;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
+.container_dark {
+  width: 100%;
+  height: 100vh;
+  background-color: #232323;
+  overflow-x: hidden;
 }
-
-.job h2 {
-  font-family: "Glimp", sans-serif;
-  font-size: 38px;
-  font-weight: bold;
-}
-
-.greeting h1 {
-  font-family: "Bebas Neue", sans-serif;
-  font-size: 82px;
-  line-height: 82px;
-  font-weight: 700;
-}
-
-.greeting span {
-  background: linear-gradient(
-    130deg,
-    rgba(255, 255, 255, 1) 15%,
-    rgba(195, 8, 63, 1) 15%,
-    rgba(195, 8, 63, 1) 49%,
-    rgba(255, 255, 255, 1) 50%,
-    rgba(195, 8, 63, 1) 51%,
-    rgba(195, 8, 63, 1) 85%,
-    rgba(255, 255, 255, 1) 85%
-  );
-  background-size: 400%;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  -webkit-background-clip: text;
-  animation: gradientText 14s linear infinite;
-}
-
-@keyframes gradientText {
-  0% {
-    background-position: 0%;
-  }
-  100% {
-    background-position: 400%;
-  }
-}
-
-.hero_container img {
-  z-index: 9;
-  display: block;
-  max-height: 100vh;
-  width: auto;
-}
-
-@media (max-width: 885px) {
-  .text {
-    position: absolute;
-    top: 0;
-    margin-top: 12vh;
-  }
-
-  .hero_container img {
-    position: absolute;
-    height: 62vh;
-    width: auto;
-    bottom: 0;
-  }
-
-  .job h2 {
-    font-size: 24px;
-    text-align: center;
-    font-weight: 600;
-  }
-
-  .greeting h1 {
-    font-size: 40px;
-    line-height: normal;
-    text-align: center;
-  }
-}
-
-@media (min-width: 886px) and (max-width: 1580px) {
-  .text {
-    position: absolute;
-    text-align: center;
-    bottom: 10vh;
-  }
-
-  .hero_container img {
-    position: absolute;
-    width: auto;
-    bottom: 0;
-  }
-
-  .job h2 {
-    font-size: 34px;
-  }
-
-  .greeting h1 {
-    font-size: 72px;
-    line-height: 72px;
-  }
-}
-
-@media (min-width: 1580.5px) and (max-width: 1725px) {
-  .text {
-    margin-left: 1vw;
-  }
+.stars {
+  position: absolute;
+  width: 101vw;
+  height: 105vh;
+  top: -5vh;
+  overflow-x: hidden;
 }

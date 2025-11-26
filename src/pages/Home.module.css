@@ -3,3 +3,7 @@
 .body {
   background-color: #262629;
 }
+
+body {
+  overflow-x: hidden;
+}

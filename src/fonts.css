@@ -1,15 +1,22 @@
 @font-face {
-  font-family: "Bebas Neue";
+  font-family: "BebasNeue";
   font-weight: normal;
   font-style: normal;
   src: url("./assets/fonts/bebas-neue/BebasNeue-Regular.otf") format("opentype");
 }
 
 @font-face {
-  font-family: "Mailand";
+  font-family: "Nomaden";
   font-weight: normal;
   font-style: normal;
-  src: url("./assets/fonts/mailand/Mailand Demo.otf") format("opentype");
+  src: url("./assets/fonts/Nomaden/Nomaden-DEMO.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "Italianno";
+  font-weight: normal;
+  font-style: normal;
+  src: url("./assets/fonts/italianno/Italianno-Regular.ttf");
 }
 
 @font-face {
@@ -17,4 +24,10 @@
   font-weight: normal;
   font-style: normal;
   src: url("./assets/fonts/glimp/Glimp-CondensedThin.ttf");
+}
+@font-face {
+  font-family: "Poppins";
+  font-weight: normal;
+  font-style: normal;
+  src: url("./assets/fonts/Poppins/Poppins-Regular.ttf");
 }

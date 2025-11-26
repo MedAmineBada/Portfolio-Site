@@ -1,23 +1,20 @@
 import styles from "./hero.module.css";
+import Navigation from "@/components/nav/nav.jsx";
 import Stars from "@/components/hero/stars/stars.jsx";
-function Hero() {
+
+function Hero({ darkmode = false, setDarkMode = {} }) {
   return (
     <>
-      <div className={styles.hero_container}>
-        <div className={styles.text}>
-          <div className={styles.job}>
-            <h2>Software Developer & IT Student</h2>
-          </div>
-          <div className={styles.greeting}>
-            <h1>
-              Hello! I'm <span>Mohammed</span>,<br /> Welcome to my portfolio
-              site.
-            </h1>
-          </div>
+      <div className={darkmode ? styles.container_dark : styles.container}>
+        <Navigation
+          role="Software Developer & IT Student"
+          darkmode={darkmode}
+          setDarkMode={setDarkMode}
+        />
+        <div className={styles.stars}>
+          <Stars darkmode={darkmode}></Stars>
         </div>
-        <img src="src/assets/images/me.png" alt="" />
       </div>
-      <Stars></Stars>
     </>
   );
 }
