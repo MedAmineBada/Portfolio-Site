@@ -1,4 +1,5 @@
 import styles from "./nav.module.css";
+import MediaQuery from "react-responsive";
 export default function Navigation({
   darkmode = false,
   setDarkMode = {},
@@ -16,7 +17,12 @@ export default function Navigation({
           <img src="/logo_w.png" alt="logo" />
         </div>
         <div>
-          <h1>Mohammed Amine Bada</h1>
+          <MediaQuery maxWidth={385}>
+            <h1>Mohammed Bada</h1>
+          </MediaQuery>
+          <MediaQuery minWidth={385.5}>
+            <h1>Mohammed Amine Bada</h1>
+          </MediaQuery>
           <h2>{role}</h2>
         </div>
       </div>
@@ -32,7 +38,7 @@ export default function Navigation({
           }}
           className={styles.switch}
         >
-          <h2>{darkmode ? "Switch to Light Theme" : "Switch to Dark Theme"}</h2>
+          <h2>{darkmode ? "Light Theme" : "Dark Theme"}</h2>
         </div>
         <div className={styles.nav}>
           <svg
