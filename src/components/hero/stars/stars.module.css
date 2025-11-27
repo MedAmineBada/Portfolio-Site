@@ -47,7 +47,7 @@
   transform: translateY(-50%);
   width: 30rem;
   height: 0.1rem;
-  background: linear-gradient(90deg, #1a1a1c, transparent);
+  background: linear-gradient(90deg, #232323, transparent);
 }
 
 .star_bg_dark span::before {
@@ -168,7 +168,7 @@
   top: -1vh;
   position: absolute;
   width: 100%;
-  height: 101vh;
+  height: 106vh;
   overflow: hidden;
 }
 

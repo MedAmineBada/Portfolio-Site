@@ -9,7 +9,7 @@
   font-family: "Nomaden";
   font-weight: normal;
   font-style: normal;
-  src: url("./assets/fonts/Nomaden/Nomaden-DEMO.otf") format("opentype");
+  src: url("assets/fonts/Nomaden/Nomaden-DEMO.otf") format("opentype");
 }
 
 @font-face {

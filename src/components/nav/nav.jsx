@@ -1,12 +1,11 @@
 import styles from "./nav.module.css";
-import Stars from "@/components/hero/stars/stars.jsx";
 export default function Navigation({
   darkmode = false,
   setDarkMode = {},
   role,
 }) {
   return (
-    <div className={darkmode ? styles.container_darkmode : styles.container}>
+    <div className={`${styles.container} ${darkmode ? styles.dark : ""}`}>
       <div className={styles.logo}>
         <div
           className={styles.img}
@@ -16,7 +15,7 @@ export default function Navigation({
         >
           <img src="/logo_w.png" alt="logo" />
         </div>
-        <div className={styles.text}>
+        <div>
           <h1>Mohammed Amine Bada</h1>
           <h2>{role}</h2>
         </div>
