@@ -40,6 +40,7 @@
   background-color: var(--bg-color);
   padding: 0 2%;
   border-radius: 10px;
+
   .logo {
     display: flex;
     align-items: center;
@@ -128,7 +129,7 @@
     transition-duration: 300ms;
   }
   .right .switch {
-    padding: 10px;
+    padding: 12px 10px;
     border-radius: 10px;
     transition-duration: 300ms;
     cursor: pointer;
@@ -143,9 +144,87 @@
 }
 
 @media screen and (max-width: 1024px) {
+  .container {
+    .nav {
+      padding: 5px;
+    }
+    .right .switch {
+      padding: 8px 5px;
+    }
+    .logo {
+      gap: 10px;
+      padding: 7px 0;
+    }
+
+    .logo h1 {
+      font-size: 25px;
+    }
+
+    .logo h2 {
+      font-size: 12px;
+    }
+
+    .nav svg {
+      font-size: 20px;
+    }
+
+    .right h2 {
+      cursor: pointer;
+      text-transform: uppercase;
+      margin: 0;
+      font-family: Poppins, sans-serif;
+      font-size: 12px;
+      transition-duration: 300ms;
+    }
+    .img {
+      width: 8%;
+      padding: 0 2px;
+    }
+    .right {
+    }
+  }
 }
 
 @media screen and (max-width: 768px) {
+  .container {
+    .nav {
+      padding: 5px;
+    }
+    .right .switch {
+      padding: 8px 5px;
+    }
+    .logo {
+      gap: 10px;
+      padding: 7px 0;
+    }
+
+    .logo h1 {
+      font-size: 25px;
+    }
+
+    .logo h2 {
+      font-size: 12px;
+    }
+
+    .nav svg {
+      font-size: 20px;
+    }
+
+    .right h2 {
+      cursor: pointer;
+      text-transform: uppercase;
+      margin: 0;
+      font-family: Poppins, sans-serif;
+      font-size: 12px;
+      transition-duration: 300ms;
+    }
+    .img {
+      width: 8%;
+      padding: 0 2px;
+    }
+    .right {
+    }
+  }
 }
 
 @media screen and (max-width: 480px) {
